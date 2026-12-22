@@ -155,13 +155,13 @@ http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5beb41da-ff97-42af-a31f-3787ee6878b6/chlogo-clb-guide/120/91",  HBO Drama HD East
 http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/16485
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/4fc097f1-e123-4b41-b302-faf4e7d82118/chlogo-clb-guide/120/91",  HBO East
-http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/18429
+http://edge02.cdn.omxx.net/live/en/us/unit/hbo_east_hd/index.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/51cfd7f4-0f6e-4c9b-b2ec-646afb3f7d93/chlogo-clb-guide/120/91",  HBO Hits HD East
 http://4.30.180.36:8420/hbo2/index.m3u8?token=test
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/efe03e4e-1994-4716-a74d-8948f01c856e/chlogo-clb-guide/120/91",  HBO Latino
 http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/45471
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9cc69dee-d1f4-4f2d-a646-657b2ddbc5f7/chlogo-clb-guide/120/91",  HBO Movies HD
-http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/18428
+http://edge02.cdn.omxx.net/live/en/us/unit/hbo_zone/index.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/9/9e/Heroes_%26_Icons_logo.svg/960px-Heroes_%26_Icons_logo.svg.png",  Heroes & Icons
 http://4.30.180.36:8420/heroes/index.m3u8?token=test
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",  HGTV
