@@ -125,7 +125,7 @@ http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/97c42c68-6aca-4e70-8368-381efcb10cbf/chlogo-clb-guide/120/91",  Fuse
 http://23.237.104.106:8080/USA_FUSE/index.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/af2ab375-0902-4865-acb5-61df66acca5b/chlogo-clb-guide/120/91",  FX
-http://23.237.104.27:8080/USA_FXX/index.m3u8
+http://23.237.104.27:8080/USA_FX/index.m3u8
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.ibb.co/KJnkVT8/IMG-2453.webp",  FX Movie Channel
 http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/44031
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d48f198b-6a0f-4d53-9749-222e38f8847b/chlogo-clb-guide/120/91",  FXX
