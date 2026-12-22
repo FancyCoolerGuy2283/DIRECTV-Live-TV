@@ -125,11 +125,11 @@ http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/97c42c68-6aca-4e70-8368-381efcb10cbf/chlogo-clb-guide/120/91",  Fuse
 http://23.237.104.106:8080/USA_FUSE/index.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/af2ab375-0902-4865-acb5-61df66acca5b/chlogo-clb-guide/120/91",  FX
-http://23.237.104.106:8080/USA_FX/index.m3u8
+http://23.237.104.27:8080/USA_FXX/index.m3u8
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.ibb.co/KJnkVT8/IMG-2453.webp",  FX Movie Channel
 http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/44031
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d48f198b-6a0f-4d53-9749-222e38f8847b/chlogo-clb-guide/120/91",  FXX
-http://23.237.104.106:8080/USA_FXX/index.m3u8
+http://23.237.104.27:8080/USA_FXX/index.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6d1cd9b3-d125-4e87-a37f-0309c1459f8a/chlogo-clb-guide/120/91",  FYI
 http://ultratv.one:2095/live/hCPtsREFtA/Xj25tg0ZXi/2121820.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://i.ibb.co/j9kGjw2v/IMG-2470.png",  Galavision
@@ -267,7 +267,7 @@ http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.imgur.com/HFmkjiR.png", Scientology Network
 https://stream6.scientology.org/master.m3u8
 #EXTINF:-1 group-title="National Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png", SEC Network HD
-http://23.237.104.27:8080/USA_SEC_NETWORK/index.m3u8
+http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 #EXTINF:-1 group-title="News & Information" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Shop_LC_Logo.svg", Shop LC HD
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/master.m3u8
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png",  SHOWTIME 2 HD
