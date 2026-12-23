@@ -20,19 +20,19 @@ http://23.239.31.26:8989/axstv/index.m3u8
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://i.imgur.com/pTiiPz0.png", BBC America
 http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://i.imgur.com/L2LZpsj.png",  BET
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/89c5c432-4596-47ef-a801-1b0308ba6994/chlogo-clb-guide/120/91",  BET
 http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://i.imgur.com/oafsrlo.png",  BET Her
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a8a891ae-7b6c-4195-9863-fc261d5a0d77/chlogo-clb-guide/120/91",  BET Her
 http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/44066
-#EXTINF:-1 group-title="National Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",  Big Ten
+#EXTINF:-1 group-title="National Sports" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9a1380bd-3201-4fdd-a46e-c71a0453c87a/chlogo-clb-guide/120/91",  Big Ten
 http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/16493
 #EXTINF:-1 group-title="News & Information" tvg-logo="https://i.imgur.com/R7FCaB5.png", Bloomberg TV
 http://40.160.24.56/BLOOMBERG_SD/index.m3u8
-#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",  Boomerang
+#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/efabe7f5-d961-4434-b4a6-339d13b7c4e9/chlogo-clb-guide/120/91",  Boomerang
 http://212.5.144.156:8080/boomerang/index.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/e/e0/Bounce_TV_logo.svg/960px-Bounce_TV_logo.svg.png",  BounceTV
 http://23.237.104.106:8080/USA_BOUNCE/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://i.imgur.com/JmTIRLF.png",  Bravo
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/83249ad9-5836-4d16-a5f7-9cc2a42032c9/chlogo-clb-guide/120/91",  Bravo
 http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8
 #EXTINF:-1 group-title="Family & Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",  Cartoon Network
 http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8
@@ -40,15 +40,15 @@ http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8
 https://tvsen3.aynaott.com/34fJSjZP/index.m3u8
 #EXTINF:-1 group-title="National Sports" tvg-logo="https://i.imgur.com/A8CnA8g.png", CBS Sports Network HD
 http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://i.ibb.co/6JL79rbZ/IMG-2472.png",  Cinemax Action
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/bf3ed883-db9f-40d0-afaa-77ca71911e24/chlogo-clb-guide/120/91",  Cinemax Action
 http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/27039
-#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.ibb.co/m5yymtMw/IMG-2478.png",  Cinemax Classics HD
+#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c6dc4d77-8cc4-4de1-9b69-8b27577c49c2/chlogo-clb-guide/120/91",  Cinemax Classics HD
 http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
-#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.ibb.co/tTPkXgC8/IMG-2399.png",  Cinemax East
+#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/577da2f8-1c59-4297-8956-c24d30b1d967/chlogo-clb-guide/120/91",  Cinemax East
 http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/18439
-#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.ibb.co/Kp7m2G19/IMG-2477.png",  Cinemax Hits HD
+#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/45cdfc9d-1228-4b50-8987-7c82db99f1ba/chlogo-clb-guide/120/91",  Cinemax Hits HD
 http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
-#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.ibb.co/4w27VFFr/IMG-2468.png",  Cinemx HD
+#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6a2752b0-1ce4-494f-9788-7931e8222025/chlogo-clb-guide/120/91",  Cinemx HD
 http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/58938
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://i.imgur.com/US0T6DC.png",  Cleo TV
 http://40.160.24.56/Cleo_TV_SD/index.m3u8
@@ -80,21 +80,21 @@ http://40.160.24.56/C-SPAN_2_SD/index.m3u8
 http://40.160.24.56/DAYSTAR_TV_SD/index.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6903683f-175f-4289-bec6-1de345090173/chlogo-clb-guide/120/91",  Destination America HD
 http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8
-#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://i.imgur.com/pdNGDJ8.png",  Discovery Family Channel
+#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/429ccc87-fcaf-4a61-8bff-fcb4299eef8d/chlogo-clb-guide/120/91",  Discovery Family Channel
 https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",  Discovery
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/4d2c2d58-cb18-44fe-8f9b-96637b1aac60/chlogo-clb-guide/120/91",  Discovery
 http://23.237.104.106:8080/USA_DISCOVERY/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://i.imgur.com/ObPFgT8.png",  Discovery Life
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5372d13d-fe7d-4b4f-b1e9-b28435f3a7c7/chlogo-clb-guide/120/91",  Discovery Life
 http://40.160.24.56/DISCOVERY_LIFE_SD/index.m3u8
-#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://i.imgur.com/1pQPxu3.png",  Discovery Turbo
+#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/32f60ebb-2e14-4265-b5bf-1c63f1d58f7c/chlogo-clb-guide/120/91",  Discovery Turbo
 https://gpuserver3.tier1streams.com/MOTORTREND/index.m3u8
-#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png",  Disney Channel HD
+#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/8ef7ede4-94b2-44c3-bced-ecf138fe1c9b/chlogo-clb-guide/120/91",  Disney Channel HD
 http://4.30.180.36:8420/disneychannel/index.m3u8?token=test
-#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",  Disney Junior HD
+#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b49573ad-cf93-4c89-81dd-c06ce57822f2/chlogo-clb-guide/120/91",  Disney Junior HD
 http://23.237.104.106:8080/USA_DISNEY_JUNIOR/index.m3u8
-#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",  Disney XD HD
+#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b7c1fb6b-0eb7-4fa9-b7e0-1005f699fbb6/chlogo-clb-guide/120/91",  Disney XD HD
 http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://i.imgur.com/TWFDkap.png", E!
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b587c1f5-49ec-4006-b806-9073e5f53d50/chlogo-clb-guide/120/91", E!
 http://23.237.104.106:8080/USA_E/index.m3u8
 #EXTINF:-1 group-title="National Sports" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d1f76753-8507-4df5-bdeb-77ce20690d9d/chlogo-clb-guide/120/91",  ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
@@ -222,25 +222,27 @@ http://restream-live.realiptv.to:8080/live/monstercable/Dq6jjknxCr/3821.ts
 https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/NewsNation_logo.svg/960px-NewsNation_logo.svg.png",  NewsNation HD
 http://40.160.24.58/NEWSNATION/index.m3u8
-#EXTINF:-1 group-title="National Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",  NFL Network HD
+#EXTINF:-1 group-title="National Sports" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b9b1b688-8d78-4580-8913-e98fe3bd9b05/chlogo-clb-guide/120/91",  NFL Network HD
 http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
-#EXTINF:-1 group-title="National Sports" tvg-logo="https://i.imgur.com/UNZ8bef.png",  NHL Network HD
+#EXTINF:-1 group-title="National Sports" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/1f16d48c-530d-446f-a759-2d7c7a8a527a/chlogo-clb-guide/120/91", NFL Red Zone
+http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8
+#EXTINF:-1 group-title="National Sports" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/028e8e6c-3ecd-4248-a436-1f3284a3f955/chlogo-clb-guide/120/91",  NHL Network HD
 https://nhl-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Family & Kids" tvg-logo="https://i.imgur.com/KT4tdQs.png",  Nick Jr. HD
 http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
-#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://i.imgur.com/E84jnP8.png",  Nickelodeon East HD
+#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/18ee6c13-d93a-4f79-bd02-21bd18b052a3/chlogo-clb-guide/120/91",  Nickelodeon East HD
 http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
-#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/960px-Nicktoons_Logo_2023.svg.png",  Nicktoons
+#EXTINF:-1 group-title="Family & Kids" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/41a3b6f2-8fbd-416d-9c61-b150d4006711/chlogo-clb-guide/120/91",  Nicktoons
 http://41.205.93.154/NICKTOONS/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://i.imgur.com/A3o9gvc.png",  Ovation HD
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9e44efca-a796-4d96-a15f-25c0e75f90ce/chlogo-clb-guide/120/91",  Ovation HD
 https://gpuserver5.tier1streams.com/OVATION/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/OWN_2011_logo.svg/960px-OWN_2011_logo.svg.png",  OWN HD
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f1082500-8827-43bd-a782-583a56f5b2db/chlogo-clb-guide/120/91",  OWN HD
 http://23.237.104.106:8080/USA_OWN/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Oxygen_TV_%282017_Logo%29.svg/960px-Oxygen_TV_%282017_Logo%29.svg.png", Oxygen True Crime
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2b054eaf-3dd6-4178-9a91-5dd02f58791a/chlogo-clb-guide/120/91", Oxygen True Crime
 http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",  Paramount TV
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/35132820-6521-4eb9-9ccf-1dd42de1a5c3/chlogo-clb-guide/120/91",  Paramount TV
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
-#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.imgur.com/Or0LKsu.png",  Paramount+ With Showtime East HD
+#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/0bba36e4-7802-43c0-ad3f-cc0ff064a518/chlogo-clb-guide/120/91",  Paramount+ With Showtime East HD
 http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/14127
 #EXTINF:-1 group-title="Local Channel" tvg-logo="https://i.imgur.com/8c8isLj.png",  PBS
 https://pbs.lls.cdn.pbs.org/est/index.m3u8
@@ -250,25 +252,25 @@ https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 https://gpuserver5.tier1streams.com/POP/index.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d6/Pursuit_Channel_logo.png", Pursuit Channel HD
 https://a-cdn.klowdtv.com/live3/pursuit_720p/playlist.m3u8
-#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png", QVC HD
+#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/352ed336-6f24-4801-8a2d-711bf8e86317/chlogo-clb-guide/120/91", QVC HD
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8
-#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.imgur.com/NxbDjfI.png", QVC2
+#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d1d47246-2807-4675-b3ce-ed179689fec5/chlogo-clb-guide/120/91", QVC2
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
-#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.imgur.com/edswdOO.png", QVC3
+#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/cdc92164-5416-44a1-a03a-3dc5713c0cd0/chlogo-clb-guide/120/91", QVC3
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
-#EXTINF:-1 group-title="National Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg", RACER Network
+#EXTINF:-1 group-title="National Sports" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/21e41317-1a4e-4302-b43e-b916fa1e7534/chlogo-clb-guide/120/91", RACER Network
 https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png", Reelz Channel HD
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a5f102f9-b54d-4431-b702-053fd4c7616e/chlogo-clb-guide/120/91", ReelzChannel HD
 http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8
-#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.imgur.com/eaYnGpH.png", Revolt HD
+#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.imgur.com/eaYnGpH.png", Revolt
 http://23.237.104.106:8080/USA_REVOLT/index.m3u8
-#EXTINF:-1 group-title="News & Information" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",  Science HD
+#EXTINF:-1 group-title="News & Information" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/96c2990a-a4f4-4009-8076-a62ee28ae061/chlogo-clb-guide/120/91",  Science
 http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.imgur.com/HFmkjiR.png", Scientology Network
 https://stream6.scientology.org/master.m3u8
-#EXTINF:-1 group-title="National Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png", SEC Network HD
+#EXTINF:-1 group-title="National Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png", SEC Network
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
-#EXTINF:-1 group-title="News & Information" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Shop_LC_Logo.svg", Shop LC HD
+#EXTINF:-1 group-title="News & Information" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Shop_LC_Logo.svg", Shop LC
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/master.m3u8
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png",  SHOWTIME 2 HD
 http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
@@ -318,11 +320,11 @@ http://restream-live.realiptv.to:8080/live/monstercable/Dq6jjknxCr/3962.ts
 https://messi.damitv.st/papi/ts/starzkidsfamily-usa/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SundanceTV_2014.svg/960px-SundanceTV_2014.svg.png",  Sundance TV
 http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://i.imgur.com/4fMWhUE.png",  Syfy
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f859a25e-eb37-4fde-bc34-612d415b8bb2/chlogo-clb-guide/120/91",  Syfy
 http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/TBS_Network-logo.svg/960px-TBS_Network-logo.svg.png",  TBS
 https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",  TCM
+#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6b20b8de-3094-48f4-ad7b-4eecc2f8d48a/chlogo-clb-guide/120/91",  TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 group-title="Family & Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/960px-TeenNick_logo_2023_%28outline%29.svg.png",  TeenNick
 http://tvsen7.aynascope.net/teennick/index.m3u8
