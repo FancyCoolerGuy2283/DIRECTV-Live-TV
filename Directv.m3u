@@ -154,7 +154,9 @@ http://41.205.93.154/HALLMARK/index.m3u8
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/703c22aa-7be9-43b4-a3fb-d828479bc421/chlogo-clb-guide/120/91",  HBO Comedy East HD
 http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5beb41da-ff97-42af-a31f-3787ee6878b6/chlogo-clb-guide/120/91",  HBO Drama HD East
-http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/16485
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2742f4791f17231bdb933844dabfb5bc:3c49eb8a723248f87fb8c3722874557e
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/o6rq3swwr4/out/v1/6a362c145af241e5a6eb45e0729ce5e6/cenc.mpd
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/4fc097f1-e123-4b41-b302-faf4e7d82118/chlogo-clb-guide/120/91",  HBO East
 http://edge02.cdn.omxx.net/live/en/us/unit/hbo_east_hd/index.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/51cfd7f4-0f6e-4c9b-b2ec-646afb3f7d93/chlogo-clb-guide/120/91",  HBO Hits HD East
