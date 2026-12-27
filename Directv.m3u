@@ -67,7 +67,9 @@ http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/27039
 http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/577da2f8-1c59-4297-8956-c24d30b1d967/chlogo-clb-guide/120/91",  Cinemax East
-http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/18439
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3a5fc143bea61aa94eee0479933d5e72:8a365e8c3e2b8efdbcaab16d07c3b929
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/rckhgp0mdp/out/v1/3952b81ea31d45b38372b128371301d2/cenc.mpd
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/45cdfc9d-1228-4b50-8987-7c82db99f1ba/chlogo-clb-guide/120/91",  Cinemax Hits HD
 http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
@@ -227,7 +229,9 @@ http://23.237.104.27:8080/USA_HALLMARK/index.m3u8
 http://41.205.93.154/HALLMARK/index.m3u8
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/703c22aa-7be9-43b4-a3fb-d828479bc421/chlogo-clb-guide/120/91",  HBO Comedy East HD
-http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=217624a3983b3593ca7d1f3b01042d4f:fecaa3486d9deef3f7f0e1a95b662cb7
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/f6ns8qsqde/out/v1/0827e077a8224107a1e6137627cc8198/cenc.mpd
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5beb41da-ff97-42af-a31f-3787ee6878b6/chlogo-clb-guide/120/91",  HBO Drama HD East
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -235,7 +239,9 @@ http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/o6rq3swwr4/out/v1/6a362c145af241e5a6eb45e0729ce5e6/cenc.mpd
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/4fc097f1-e123-4b41-b302-faf4e7d82118/chlogo-clb-guide/120/91",  HBO East
-http://edge02.cdn.omxx.net/live/en/us/unit/hbo_east_hd/index.m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"225c28ca172a4ab090974417a7487976":"3cfcdf7fdd6f3c63966ba46e00a7dcd7","5434a3d879e24a3f9e454fb7abb96c7d":"3cfcdf7fdd6f3c63966ba46e00a7dcd7","e0262045164f44a98b64e2ee5d691799":"3cfcdf7fdd6f3c63966ba46e00a7dcd7"}
+https://megatvorigin01-ccdia.megacable.com.ar/content/live/HBO_HD/master.mpd
 
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/51cfd7f4-0f6e-4c9b-b2ec-646afb3f7d93/chlogo-clb-guide/120/91",  HBO Hits HD East
 http://4.30.180.36:8420/hbo2/index.m3u8?token=test
@@ -244,7 +250,9 @@ http://4.30.180.36:8420/hbo2/index.m3u8?token=test
 http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/45471
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9cc69dee-d1f4-4f2d-a646-657b2ddbc5f7/chlogo-clb-guide/120/91",  HBO Movies HD
-http://edge02.cdn.omxx.net/live/en/us/unit/hbo_zone/index.m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b380bec87af5c16ee145bbf8cd7d65e:edcb65d1269bd76f166d6bc56114211f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/u7xfabrc5b/out/v1/67371e988d6649afbde43ba1e9747550/cenc.mpd
 
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/9/9e/Heroes_%26_Icons_logo.svg/960px-Heroes_%26_Icons_logo.svg.png",  Heroes & Icons
 http://4.30.180.36:8420/heroes/index.m3u8?token=test
