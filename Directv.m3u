@@ -74,7 +74,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/rckhgp0mdp/out/v
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/45cdfc9d-1228-4b50-8987-7c82db99f1ba/chlogo-clb-guide/120/91",  Cinemax Hits HD
 http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 
-#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6a2752b0-1ce4-494f-9788-7931e8222025/chlogo-clb-guide/120/91",  Cinemáx HD (Audio Track)
+#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6a2752b0-1ce4-494f-9788-7931e8222025/chlogo-clb-guide/120/91",  Cinemx HD (Audio Track)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3a5fc143bea61aa94eee0479933d5e72:8a365e8c3e2b8efdbcaab16d07c3b929
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/rckhgp0mdp/out/v1/3952b81ea31d45b38372b128371301d2/cenc.mpd
