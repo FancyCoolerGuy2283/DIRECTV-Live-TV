@@ -309,9 +309,7 @@ https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/in
 https://gpuserver3.tier1streams.com/MLB_Network/index.m3u8
 
 #EXTINF:-1 group-title="News & Information" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/MS_NOW_logo.svg/960px-MS_NOW_logo.svg.png", MS Now
-
 #EXTVLCOPT:http-referrer:https://usnewson.com/
-
 #EXTVLCOPT:http-user-agent:Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
 https://p13.usnlive.com/stream/msnbc.m3u8
 
@@ -454,7 +452,7 @@ https://gpuserver5.tier1streams.com/START_TV/index.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/starz_cinema_east/index.m3u8
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.imgur.com/JpKvjZe.png",  STARZ Comedy HD
-http://edge02.cdn.omxx.net/live/en/us/unit/starz_comedy/index.m3u8
+http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.imgur.com/N7oSm4d.png",  STARZ East HD
 http://23.237.104.27:8080/USA_STARZ/index.m3u8
@@ -490,7 +488,7 @@ https://messi.damitv.st/papi/tv/playlist/aHR0cHM6Ly94YW1lbGVvbi5waGFudGVtbGlzLnR
 http://restream-live.realiptv.to:8080/live/monstercable/Dq6jjknxCr/3962.ts
 
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://i.imgur.com/eE9FzEP.png",  STARZ Kids & Family HD
-https://messi.damitv.st/papi/ts/starzkidsfamily-usa/playlist.m3u8
+http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
 
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SundanceTV_2014.svg/960px-SundanceTV_2014.svg.png",  Sundance TV
 http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
