@@ -74,8 +74,10 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/rckhgp0mdp/out/v
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/45cdfc9d-1228-4b50-8987-7c82db99f1ba/chlogo-clb-guide/120/91",  Cinemax Hits HD
 http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 
-#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6a2752b0-1ce4-494f-9788-7931e8222025/chlogo-clb-guide/120/91",  Cinemx HD
-http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/58938
+#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6a2752b0-1ce4-494f-9788-7931e8222025/chlogo-clb-guide/120/91",  Cinemáx HD (Audio Track)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3a5fc143bea61aa94eee0479933d5e72:8a365e8c3e2b8efdbcaab16d07c3b929
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/rckhgp0mdp/out/v1/3952b81ea31d45b38372b128371301d2/cenc.mpd
 
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://i.imgur.com/US0T6DC.png",  Cleo TV
 http://40.160.24.56/Cleo_TV_SD/index.m3u8
@@ -377,7 +379,7 @@ http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/0bba36e4-7802-43c0-ad3f-cc0ff064a518/chlogo-clb-guide/120/91",  Paramount+ With Showtime East HD
-http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/14127
+http://41.205.93.154/SHOWTIMES/index.m3u8
 
 #EXTINF:-1 group-title="Local Channel" tvg-logo="https://i.imgur.com/8c8isLj.png",  PBS
 https://pbs.lls.cdn.pbs.org/est/index.m3u8
@@ -422,10 +424,10 @@ http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/master.m3u8
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png",  SHOWTIME 2 HD
-http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
+http://4.30.180.36:8420/showtime2/index.m3u8?token=test
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Showtime_Extreme.svg/960px-Showtime_Extreme.svg.png",  Showtime Extreme HD
-http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/16482
+http://4.30.180.36:8420/showtimeextreme/index.m3u8?token=test
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Showtime_Family_Zone.svg/960px-Showtime_Family_Zone.svg.png",  Showtime Family & Zone HD
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
@@ -449,7 +451,7 @@ https://gpuserver5.tier1streams.com/Sportsman_Channel/index.m3u8
 https://gpuserver5.tier1streams.com/START_TV/index.m3u8
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.imgur.com/ghzzKoT.png",  STARZ Cinema HD
-http://edge02.cdn.omxx.net/live/en/us/unit/starz_cinema_east/index.m3u8
+http://4.30.180.36:8420/starzcinema/index.m3u8?token=test
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.imgur.com/JpKvjZe.png",  STARZ Comedy HD
 http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
