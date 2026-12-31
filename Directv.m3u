@@ -36,7 +36,7 @@ http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a8a891ae-7b6c-4195-9863-fc261d5a0d77/chlogo-clb-guide/120/91",  BET Her
 http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/44066
 
-#EXTINF:-1 group-title="National Sports" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9a1380bd-3201-4fdd-a46e-c71a0453c87a/chlogo-clb-guide/120/91",  Big Ten
+#EXTINF:-1 group-title="National Sports" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9a1380bd-3201-4fdd-a46e-c71a0453c87a/chlogo-clb-guide/120/91",  Big Ten Network
 http://23.237.104.106:8080/USA_BTN/index.m3u8
 
 #EXTINF:-1 group-title="News & Information" tvg-logo="https://i.imgur.com/R7FCaB5.png", Bloomberg TV
@@ -185,7 +185,7 @@ http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTINF:-1 group-title="National Sports" tvg-logo="https://i.imgur.com/LHtxKI8.png",  FOX Sports 2
 http://23.237.104.27:8080/USA_FS1/index.m3u8
 
-#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.ibb.co/FcqBJS4/IMG-2498.png",  Freeform HD
+#EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.ibb.co/FcqBJS4/IMG-2498.png",  Freeform
 http://4.30.180.36:8420/freeform/index.m3u8?token=test
 
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/97c42c68-6aca-4e70-8368-381efcb10cbf/chlogo-clb-guide/120/91",  Fuse
@@ -195,7 +195,7 @@ http://23.237.104.106:8080/USA_FUSE/index.m3u8
 http://23.237.104.27:8080/USA_FX/index.m3u8
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://i.ibb.co/KJnkVT8/IMG-2453.webp",  FX Movie Channel
-http://etvserv.xyz:55337/tazz607/s8iD3k3nY2/44031
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODEiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M182Xzc1XzEzMzkiLCJ0cyI6MTc5NjkzMjYyODYzM30
 
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d48f198b-6a0f-4d53-9749-222e38f8847b/chlogo-clb-guide/120/91",  FXX
 http://23.237.104.27:8080/USA_FXX/index.m3u8
