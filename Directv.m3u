@@ -242,8 +242,8 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/o6rq3swwr4/out/v
 
 #EXTINF:-1 group-title="Movies & Event" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/4fc097f1-e123-4b41-b302-faf4e7d82118/chlogo-clb-guide/120/91",  HBO East
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"225c28ca172a4ab090974417a7487976":"3cfcdf7fdd6f3c63966ba46e00a7dcd7","5434a3d879e24a3f9e454fb7abb96c7d":"3cfcdf7fdd6f3c63966ba46e00a7dcd7","e0262045164f44a98b64e2ee5d691799":"3cfcdf7fdd6f3c63966ba46e00a7dcd7"}
-https://megatvorigin01-ccdia.megacable.com.ar/content/live/HBO_HD/master.mpd
+#KODIPROP:inputstream.adaptive.license_key=266fed45577cd293af39165e8073bc19:8e805607852c0606ecc553bd234d78b2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/zzhnlvao6q/out/v1/66f60c1d629549a78a22cc2913bfb3d1/cenc.mpd
 
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/51cfd7f4-0f6e-4c9b-b2ec-646afb3f7d93/chlogo-clb-guide/120/91",  HBO Hits
 http://4.30.180.36:8420/hbo2/index.m3u8?token=test
